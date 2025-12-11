@@ -1,0 +1,531 @@
+{
+  "course1_learn": [
+    {
+      "topic": "Recyclable Materials",
+      "content": "Recycling programs usually accept materials like plastic bottles, glass bottles, cardboard, and metal cans. These materials can be processed and turned into new products, reducing waste and saving natural resources.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Recycling Bin Colors",
+      "content": "Most recycling systems use color-coded bins. The blue bin is typically used for recycling paper, plastic, metal, and glass. Green bins often collect organic waste, while black or gray bins are usually for general waste.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Why Rinse Containers",
+      "content": "Containers should be rinsed before recycling to prevent contamination. Dirty items can spoil an entire batch of recyclables, causing them to be sent to landfill instead of being reused.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Non-Recyclable Materials",
+      "content": "Some items like ceramics, greasy paper, and certain plastics cannot be recycled due to their composition or contamination risk. These items must be placed in general waste.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Benefits of Paper Recycling",
+      "content": "Recycling paper saves trees, reduces water usage, and lowers energy consumption. It also decreases the amount of paper waste sent to landfills, helping the environment.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "E-Waste Overview",
+      "content": "Electronic waste (e-waste) includes items like laptops, phones, and tablets. These contain valuable metals and harmful chemicals, so they must be recycled properly through special facilities.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Composting Basics",
+      "content": "Composting turns organic waste like food scraps and yard trimmings into nutrient-rich soil. It reduces landfill waste and supports healthy plant growth.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Green Bins Explained",
+      "content": "Green bins are used for organic waste such as food scraps, leaves, and compostable items. Keeping these separate reduces landfill waste and supports composting programs.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Recycling Plastic Bags",
+      "content": "Plastic bags should be reused or taken to special collection points for recycling. They cannot go in normal recycling bins because they clog sorting machines.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Zero-Waste Living",
+      "content": "Zero-waste living focuses on reducing waste by reusing materials, choosing durable products, and avoiding disposables. The goal is to send as little waste to landfill as possible.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course2_learn": [
+    {
+      "topic": "Home Energy Usage",
+      "content": "Heating and air conditioning consume the most energy in most homes. Proper insulation, sealing drafts, and adjusting thermostats can greatly reduce energy usage.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Energy-Efficient Lighting",
+      "content": "LED bulbs use far less electricity than incandescent or halogen bulbs. They also last much longer, making them both energy-efficient and cost-effective.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Benefits of Turning Off Lights",
+      "content": "Turning off lights when not in use reduces energy waste, lowers electricity bills, and helps bulbs last longer. It’s a simple yet effective energy-saving habit.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Smart Thermostats",
+      "content": "Smart thermostats adjust your home’s temperature automatically to save energy. They reduce unnecessary heating and cooling, cutting both emissions and electricity bills.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Energy Consumption of Appliances",
+      "content": "Microwaves use less energy than ovens because they heat food quickly. Larger appliances like heaters and ovens consume the most energy.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Solar Power Basics",
+      "content": "Solar panels convert sunlight into electricity. They reduce reliance on fossil fuels and cut greenhouse gas emissions.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Phantom Energy",
+      "content": "Devices still use small amounts of electricity when plugged in, even if turned off. Unplugging them reduces 'phantom energy' waste.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "LED vs Incandescent Lifespan",
+      "content": "LED bulbs last significantly longer than incandescent bulbs because they use energy more efficiently and produce less heat.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Energy-Efficient Homes",
+      "content": "Homes designed to be energy efficient use insulation, solar panels, and efficient appliances to lower bills and reduce emissions.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Renewable Energy Sources",
+      "content": "Renewable energy comes from natural processes that replenish over time. Wind energy is one example, producing electricity without pollution.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course3_learn": [
+    {
+      "topic": "Carpooling Benefits",
+      "content": "Carpooling reduces traffic, lowers fuel consumption, and decreases pollution. It's an easy way to practice sustainable transportation.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Buying Local",
+      "content": "Buying locally grown food reduces emissions from transportation. It also supports local farmers and reduces excessive packaging.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Reusable Bags",
+      "content": "Using reusable bags reduces single-use plastic waste. Repeated use saves resources and prevents plastic pollution.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Public Transportation",
+      "content": "Using public transport lowers emissions, reduces traffic congestion, and is often more economical than driving alone.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Sustainable Diets",
+      "content": "Eating more plant-based, local, and seasonal foods lowers your environmental impact and supports sustainable agriculture.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Reducing Carbon Footprint",
+      "content": "Actions like using reusable bags, avoiding waste, and reducing energy consumption help lower your carbon footprint.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Tree Planting",
+      "content": "Trees absorb carbon dioxide and release oxygen, helping combat climate change and improve air quality.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Eco-Friendly Materials",
+      "content": "Natural materials like cotton biodegrade more easily than plastics or synthetic fibers, making them more eco-friendly.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Water-Saving Habits",
+      "content": "Short showers conserve water, one of Earth’s most valuable resources. Every drop saved helps reduce energy used in water treatment.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Energy-Efficient Living",
+      "content": "Using efficient appliances, reducing waste, and conserving energy all contribute to sustainable living.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course4_learn": [
+    {
+      "topic": "Carbon Dioxide Basics",
+      "content": "Carbon dioxide (CO₂) is a greenhouse gas that traps heat in the atmosphere. High CO₂ levels contribute heavily to global warming.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Fossil Fuels and Emissions",
+      "content": "Burning coal, oil, and natural gas releases large amounts of CO₂. This increases climate change and environmental pollution.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Extreme Weather Effects",
+      "content": "Climate change increases the frequency of hurricanes, heatwaves, floods, and storms due to rising global temperatures.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Glacier Melt",
+      "content": "Melting glaciers raise sea levels, threatening coastal cities and ecosystems. It is one of the major consequences of global warming.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Deforestation",
+      "content": "Cutting down forests reduces biodiversity, increases carbon in the atmosphere, and damages soil health.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Renewable Energy",
+      "content": "Renewable energy sources like wind, solar, and hydroelectric power produce electricity without CO₂ emissions.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Extreme Weather Types",
+      "content": "Heatwaves, hurricanes, and floods are examples of extreme weather events intensified by climate change.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Carbon Footprint",
+      "content": "A carbon footprint measures how much CO₂ an individual or group emits through daily activities.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Benefits of Reforestation",
+      "content": "Planting forests absorbs CO₂, protects wildlife habitats, and helps restore natural ecosystems.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Impacts of Climate Change",
+      "content": "Climate change affects food supply, water availability, and human health. It requires global action to address.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course5_learn": [
+    {
+      "topic": "Zero-Waste Lifestyle",
+      "content": "Zero-waste living encourages avoiding unnecessary waste and reusing items whenever possible. The goal is to minimize landfill contributions.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Reusable Items",
+      "content": "Glass jars, metal containers, and cloth bags are durable substitutes for disposable items and can be reused repeatedly.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "The 3Rs",
+      "content": "Reduce, Reuse, Recycle is the foundation of zero-waste living. Reducing waste is the most important, followed by reusing items and recycling materials.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Avoiding Plastics",
+      "content": "Plastic bottles and packaging create long-lasting pollution. Avoiding single-use plastics is key to a zero-waste lifestyle.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Upcycling",
+      "content": "Upcycling repurposes old items like shirts or jars into useful new products, reducing waste and encouraging creativity.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Composting",
+      "content": "Composting organic waste like food scraps reduces landfill waste and creates nutrient-rich soil for gardening.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Reusable Containers",
+      "content": "Using lunch boxes, jars, and reusable containers reduces plastic waste and encourages sustainable habits.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Smart Shopping",
+      "content": "Shopping with a list prevents overbuying and reduces food waste. Planning ahead is a key zero-waste strategy.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Refusing Plastics",
+      "content": "Saying no to straws, plastic bags, and disposable utensils reduces the demand for single-use plastics.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Reusable Bottles",
+      "content": "Using a reusable bottle cuts down plastic waste and helps keep the environment clean.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course6_learn": [
+    {
+      "topic": "Saving Water",
+      "content": "Turning off taps while brushing teeth or washing dishes can save large amounts of water each year.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Fixing Leaks",
+      "content": "Even small leaks waste surprising amounts of water. Fixing leaks preserves water and reduces bills.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Rainwater Harvesting",
+      "content": "Collecting rainwater reduces the need for treated water and is a sustainable resource for gardening.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Short Showers",
+      "content": "Taking shorter showers conserves water and reduces energy used to heat the water.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Water-Efficient Fixtures",
+      "content": "Low-flow faucets and showerheads reduce water usage without lowering performance.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Pollution Prevention",
+      "content": "Properly disposing of chemicals prevents harmful substances from entering water systems and damaging ecosystems.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Greywater Reuse",
+      "content": "Greywater from sinks or showers can be safely reused for irrigation, reducing overall water consumption.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Water Conservation Benefits",
+      "content": "Saving water reduces energy use and lowers household costs. It benefits both people and the environment.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Water Scarcity",
+      "content": "Water shortages affect humans, animals, and plants. Conserving water helps reduce the impacts of scarcity.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Sustainability",
+      "content": "Conserving water is a key part of sustainability. It ensures resources remain available for future generations.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course7_learn": [
+    {
+      "topic": "Benefits of Biking",
+      "content": "Bicycling reduces traffic, lowers emissions, and provides excellent exercise. It’s one of the most sustainable transportation choices.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Carpooling",
+      "content": "Sharing rides reduces fuel use, traffic congestion, and emissions. It's an easy way to reduce environmental impact.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Electric Vehicles",
+      "content": "EVs produce fewer emissions than gasoline or diesel vehicles. They help reduce air pollution and dependence on fossil fuels.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Public Transportation",
+      "content": "Buses and trains use less energy per passenger than cars, lowering pollution and reducing city traffic.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Walking Short Distances",
+      "content": "Walking instead of driving improves health, saves money, and reduces emissions, especially for short trips.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Eco-Friendly Fuels",
+      "content": "Electric energy is cleaner than diesel or gasoline. It reduces air pollution and requires fewer fossil fuels.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Bike Sharing",
+      "content": "Bike-sharing programs promote sustainable travel and reduce urban congestion and emissions.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Low-Impact Travel",
+      "content": "Carpooling, public transit, and shared mobility reduce environmental impact compared to driving alone.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Energy Efficiency in Transportation",
+      "content": "Public buses use less energy per person than individual cars, making them a greener choice.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Electric Scooters",
+      "content": "E-scooters reduce carbon footprint for short-distance travel and are more efficient than cars.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course8_learn": [
+    {
+      "topic": "Air Pollution Sources",
+      "content": "Factories emit pollutants into the air, contributing to smog, climate change, and respiratory problems.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Plastic Pollution",
+      "content": "Plastic breaks into microplastics that pollute water, soil, and air. Reducing plastic usage prevents widespread pollution.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Battery Disposal",
+      "content": "Batteries contain toxic chemicals. Proper disposal prevents harmful substances from contaminating soil and water.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Greenhouse Gases",
+      "content": "CO₂ is a major greenhouse gas produced by burning fossil fuels. It traps heat and contributes to global warming.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Indoor Air Quality",
+      "content": "Good ventilation reduces indoor air pollution by allowing fresh air to circulate and removing contaminants.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Renewable Energy",
+      "content": "Solar power produces electricity without releasing pollutants or greenhouse gases, making it environmentally friendly.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Tree Planting",
+      "content": "Trees absorb CO₂ and release oxygen, improving air quality and reducing pollution.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Clean Fuels",
+      "content": "Clean fuels produce fewer emissions and contribute less to air pollution compared to fossil fuels.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Smokestack Emissions",
+      "content": "Emissions from factories contribute to climate change and poor air quality. Reducing these emissions is essential.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Reducing Vehicle Pollution",
+      "content": "Carpooling and using public transportation help reduce emissions from vehicles, lowering pollution levels.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course9_learn": [
+    {
+      "topic": "Endangered Species",
+      "content": "Animals like tigers are endangered due to habitat loss, hunting, and human activity. Protecting their habitats is essential for their survival.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Forest Protection",
+      "content": "Forests support wildlife, regulate climate, and provide clean air. Protecting forests preserves ecosystems and biodiversity.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Wildlife Corridors",
+      "content": "Corridors allow animals to move safely between habitats, helping populations survive and reducing roadkill.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Endangered Marine Animals",
+      "content": "Many marine animals, such as turtles, are endangered due to pollution, fishing nets, and habitat destruction.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Illegal Hunting",
+      "content": "Poaching elephants, tigers, and other wildlife threatens species survival. Anti-poaching laws and education help stop this.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Amphibian Habitats",
+      "content": "Amphibians rely on wetlands for breeding and shelter. Protecting wetlands preserves these delicate ecosystems.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Importance of Biodiversity",
+      "content": "Biodiversity ensures stability in ecosystems by supporting food chains, pollination, and climate regulation.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Coral Reefs",
+      "content": "Coral reefs are vital marine ecosystems that support thousands of species. They are threatened by warming oceans and pollution.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Habitat Destruction",
+      "content": "Deforestation and land development destroy habitats, pushing many species toward extinction.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Reforestation",
+      "content": "Planting trees restores habitats, increases biodiversity, and supports healthy ecosystems.",
+      "relatedQuestion": 10
+    }
+  ],
+
+  "course10_learn": [
+    {
+      "topic": "Green Technology",
+      "content": "Green technologies like solar panels and electric cars reduce pollution and help fight climate change.",
+      "relatedQuestion": 1
+    },
+    {
+      "topic": "Wind Energy",
+      "content": "Wind turbines generate clean electricity without producing greenhouse gases, making wind power one of the most sustainable energy sources.",
+      "relatedQuestion": 2
+    },
+    {
+      "topic": "Low-Emission Tech",
+      "content": "Electric cars reduce carbon emissions by using electricity instead of gasoline or diesel. They help reduce urban air pollution.",
+      "relatedQuestion": 3
+    },
+    {
+      "topic": "Hydroelectric Power",
+      "content": "Hydroelectric dams generate renewable electricity from flowing water. They produce no direct emissions and are highly efficient.",
+      "relatedQuestion": 4
+    },
+    {
+      "topic": "Non-Renewable Energy",
+      "content": "Coal, oil, and natural gas are nonrenewable energy sources that produce large amounts of CO₂ and contribute to climate change.",
+      "relatedQuestion": 5
+    },
+    {
+      "topic": "Energy-Saving Lights",
+      "content": "LED bulbs use far less electricity than older bulbs. They are highly energy-efficient and help lower energy bills.",
+      "relatedQuestion": 6
+    },
+    {
+      "topic": "Benefits of Electric Cars",
+      "content": "EVs help reduce carbon emissions, decrease air pollution, and use renewable electricity when available.",
+      "relatedQuestion": 7
+    },
+    {
+      "topic": "Clean Energy Sources",
+      "content": "Wind, solar, and hydropower are clean energy sources that produce electricity without polluting the air.",
+      "relatedQuestion": 8
+    },
+    {
+      "topic": "Energy-Efficient Buildings",
+      "content": "Modern buildings use insulation, efficient heating systems, and smart technology to reduce energy consumption and CO₂ emissions.",
+      "relatedQuestion": 9
+    },
+    {
+      "topic": "Smart Grids",
+      "content": "Smart grids distribute electricity efficiently, reduce waste, and help integrate renewable power sources into the energy system.",
+      "relatedQuestion": 10
+    }
+  ]
+}
