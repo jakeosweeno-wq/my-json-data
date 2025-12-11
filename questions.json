@@ -1,0 +1,582 @@
+{
+    "course1": [
+      {
+        "question": "Which item can usually be recycled?",
+        "options": ["Plastic bottle", "Food scraps", "Tissue paper", "Ceramics"],
+        "answer": "Plastic bottle"
+      },
+      {
+        "question": "What color bin is typically used for recycling?",
+        "options": ["Blue", "Red", "Black", "Green"],
+        "answer": "Blue"
+      },
+      {
+        "question": "Why should containers be rinsed before recycling?",
+        "options": [
+          "To waste water",
+          "To prevent contamination",
+          "To remove labels",
+          "It's not necessary"
+        ],
+        "answer": "To prevent contamination"
+      },
+      {
+        "question": "Which material is NOT recyclable?",
+        "options": ["Glass", "Plastic", "Ceramics", "Aluminum"],
+        "answer": "Ceramics"
+      },
+      {
+        "question": "Paper recycling helps save:",
+        "options": ["Trees", "Water", "Energy", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Which is an example of e-waste?",
+        "options": ["Laptop", "Book", "Glass bottle", "Cardboard box"],
+        "answer": "Laptop"
+      },
+      {
+        "question": "Composting mainly recycles:",
+        "options": ["Food scraps", "Plastic", "Glass", "Metal"],
+        "answer": "Food scraps"
+      },
+      {
+        "question": "Which bin is used for organic waste?",
+        "options": ["Green", "Blue", "Red", "Black"],
+        "answer": "Green"
+      },
+      {
+        "question": "Plastic bags should be:",
+        "options": ["Thrown in trash", "Reused or recycled", "Buried", "Burned"],
+        "answer": "Reused or recycled"
+      },
+      {
+        "question": "Reducing waste at home is called:",
+        "options": ["Upcycling", "Zero waste", "Landfilling", "Deforestation"],
+        "answer": "Zero waste"
+      }
+    ],
+  
+    "course2": [
+      {
+        "question": "What uses the most energy in most homes?",
+        "options": ["TV", "Refrigerator", "Heater/AC", "Laptop"],
+        "answer": "Heater/AC"
+      },
+      {
+        "question": "Which light bulb uses the least energy?",
+        "options": ["Incandescent", "Halogen", "LED", "Fluorescent"],
+        "answer": "LED"
+      },
+      {
+        "question": "Turning off unused lights helps:",
+        "options": [
+          "Lower energy waste",
+          "Make bulbs last longer",
+          "Lower bills",
+          "All of the above"
+        ],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Using smart thermostats can:",
+        "options": [
+          "Save energy",
+          "Increase bills",
+          "Increase carbon emissions",
+          "Waste water"
+        ],
+        "answer": "Save energy"
+      },
+      {
+        "question": "Which appliance consumes the least energy?",
+        "options": ["Oven", "Microwave", "Refrigerator", "Heater"],
+        "answer": "Microwave"
+      },
+      {
+        "question": "Solar panels generate:",
+        "options": ["Electricity", "Heat only", "Carbon emissions", "Oil"],
+        "answer": "Electricity"
+      },
+      {
+        "question": "Unplugging devices prevents:",
+        "options": [
+          "Phantom energy use",
+          "Water loss",
+          "Noise pollution",
+          "Plastic waste"
+        ],
+        "answer": "Phantom energy use"
+      },
+      {
+        "question": "LED lights last longer than:",
+        "options": ["Incandescent bulbs", "Solar panels", "Batteries", "CFLs"],
+        "answer": "Incandescent bulbs"
+      },
+      {
+        "question": "Energy-efficient homes help reduce:",
+        "options": ["Bills", "Emissions", "Waste", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Which energy source is renewable?",
+        "options": ["Coal", "Oil", "Wind", "Natural gas"],
+        "answer": "Wind"
+      }
+    ],
+  
+    "course3": [
+      {
+        "question": "Which is an example of sustainable transportation?",
+        "options": ["Driving alone", "Carpooling", "Diesel trucks", "Flying frequently"],
+        "answer": "Carpooling"
+      },
+      {
+        "question": "Buying local helps the environment by:",
+        "options": [
+          "Increasing packaging",
+          "Reducing transport emissions",
+          "Raising prices",
+          "Using more plastic"
+        ],
+        "answer": "Reducing transport emissions"
+      },
+      {
+        "question": "Which habit supports sustainable living?",
+        "options": [
+          "Single-use plastics",
+          "Fast fashion",
+          "Reusing bags",
+          "Leaving lights on"
+        ],
+        "answer": "Reusing bags"
+      },
+      {
+        "question": "Using public transport helps:",
+        "options": ["Reduce traffic", "Reduce pollution", "Save money", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Which is a sustainable diet choice?",
+        "options": [
+          "Eating more meat",
+          "Eating local vegetables",
+          "Eating imported fish",
+          "Buying packaged snacks"
+        ],
+        "answer": "Eating local vegetables"
+      },
+      {
+        "question": "Which reduces carbon footprint?",
+        "options": [
+          "Flying often",
+          "Using reusable bags",
+          "Driving short distances",
+          "Buying bottled water"
+        ],
+        "answer": "Using reusable bags"
+      },
+      {
+        "question": "Planting trees contributes to:",
+        "options": ["Carbon absorption", "Plastic reduction", "Energy saving", "Noise reduction"],
+        "answer": "Carbon absorption"
+      },
+      {
+        "question": "What is an eco-friendly material?",
+        "options": ["Cotton", "Plastic", "Styrofoam", "PVC"],
+        "answer": "Cotton"
+      },
+      {
+        "question": "Which practice reduces water usage?",
+        "options": ["Short showers", "Leaving taps open", "Washing cars daily", "Overwatering plants"],
+        "answer": "Short showers"
+      },
+      {
+        "question": "Using energy-efficient appliances helps:",
+        "options": ["Reduce bills", "Reduce pollution", "Conserve resources", "All of the above"],
+        "answer": "All of the above"
+      }
+    ],
+  
+    "course4": [
+      {
+        "question": "Which gas mainly contributes to climate change?",
+        "options": ["Oxygen", "Nitrogen", "Carbon dioxide (CO₂)", "Helium"],
+        "answer": "Carbon dioxide (CO₂)"
+      },
+      {
+        "question": "Which activity increases greenhouse gases?",
+        "options": ["Cycling", "Burning fossil fuels", "Planting trees", "Recycling"],
+        "answer": "Burning fossil fuels"
+      },
+      {
+        "question": "What is a major effect of climate change?",
+        "options": ["Cooler temperatures", "More extreme weather", "Less rainfall everywhere", "Thicker ozone layer"],
+        "answer": "More extreme weather"
+      },
+      {
+        "question": "Melting glaciers cause:",
+        "options": ["Rising sea levels", "Stronger winds", "Less pollution", "Energy waste"],
+        "answer": "Rising sea levels"
+      },
+      {
+        "question": "Deforestation affects:",
+        "options": ["Biodiversity", "Carbon levels", "Soil health", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Which renewable energy reduces CO₂ emissions?",
+        "options": ["Coal", "Oil", "Wind", "Natural gas"],
+        "answer": "Wind"
+      },
+      {
+        "question": "Extreme weather includes:",
+        "options": ["Hurricanes", "Floods", "Heatwaves", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Carbon footprint refers to:",
+        "options": ["Total CO₂ emissions", "Water usage", "Plastic usage", "Electricity only"],
+        "answer": "Total CO₂ emissions"
+      },
+      {
+        "question": "Planting forests helps:",
+        "options": ["Absorb CO₂", "Reduce heat", "Reduce waste", "Increase water use"],
+        "answer": "Absorb CO₂"
+      },
+      {
+        "question": "Climate change can affect:",
+        "options": ["Food supply", "Water resources", "Health", "All of the above"],
+        "answer": "All of the above"
+      }
+    ],
+  
+    "course5": [
+      {
+        "question": "What is the main goal of a zero-waste lifestyle?",
+        "options": ["Throw away less waste", "Use more plastics", "Buy new items often", "Increase landfill waste"],
+        "answer": "Throw away less waste"
+      },
+      {
+        "question": "Which item is reusable?",
+        "options": ["Plastic straw", "Paper cup", "Glass jar", "Candy wrapper"],
+        "answer": "Glass jar"
+      },
+      {
+        "question": "Which phrase summarizes zero-waste living?",
+        "options": ["Buy more, waste more", "Reduce, Reuse, Recycle", "Use once and throw away", "Convenience first"],
+        "answer": "Reduce, Reuse, Recycle"
+      },
+      {
+        "question": "What should you avoid in zero-waste living?",
+        "options": ["Plastic bottles", "Cloth bags", "Glass jars", "Metal utensils"],
+        "answer": "Plastic bottles"
+      },
+      {
+        "question": "Which item can be upcycled?",
+        "options": ["Old T-shirt", "New shoes", "Fresh fruits", "Soap"],
+        "answer": "Old T-shirt"
+      },
+      {
+        "question": "Composting helps reduce:",
+        "options": ["Organic waste", "Plastic", "Glass", "Metal"],
+        "answer": "Organic waste"
+      },
+      {
+        "question": "Reusable containers reduce:",
+        "options": ["Plastic waste", "Energy use", "Water usage", "Electricity"],
+        "answer": "Plastic waste"
+      },
+      {
+        "question": "Shopping with a list reduces:",
+        "options": ["Overbuying", "Recycling", "Composting", "Energy use"],
+        "answer": "Overbuying"
+      },
+      {
+        "question": "Refusing single-use plastics helps:",
+        "options": ["Reduce waste", "Increase pollution", "Waste water", "Burn more fuel"],
+        "answer": "Reduce waste"
+      },
+      {
+        "question": "Carrying a reusable bottle helps:",
+        "options": ["Reduce plastic bottles", "Increase waste", "Use more energy", "Pollute soil"],
+        "answer": "Reduce plastic bottles"
+      }
+    ],
+  
+    "course6": [
+      {
+        "question": "Turning off taps while brushing helps save:",
+        "options": ["Electricity", "Water", "Gas", "Time"],
+        "answer": "Water"
+      },
+      {
+        "question": "Fixing leaks in pipes prevents:",
+        "options": ["Water waste", "Air pollution", "Soil erosion", "Noise pollution"],
+        "answer": "Water waste"
+      },
+      {
+        "question": "Collecting rainwater is an example of:",
+        "options": ["Water conservation", "Energy saving", "Recycling", "Composting"],
+        "answer": "Water conservation"
+      },
+      {
+        "question": "Short showers save:",
+        "options": ["Electricity", "Water", "Gas", "Plastic"],
+        "answer": "Water"
+      },
+      {
+        "question": "Installing water-saving faucets reduces:",
+        "options": ["Water usage", "Air pollution", "Noise", "Waste"],
+        "answer": "Water usage"
+      },
+      {
+        "question": "Which practice prevents water pollution?",
+        "options": ["Recycling plastics", "Proper chemical disposal", "Using public transport", "Planting trees"],
+        "answer": "Proper chemical disposal"
+      },
+      {
+        "question": "Reusing water for gardening is called:",
+        "options": ["Greywater use", "Rainwater harvesting", "Desalination", "Recycling plastics"],
+        "answer": "Greywater use"
+      },
+      {
+        "question": "Reducing water usage saves:",
+        "options": ["Energy", "Money", "Both energy and money", "Nothing"],
+        "answer": "Both energy and money"
+      },
+      {
+        "question": "Water scarcity affects:",
+        "options": ["Humans", "Animals", "Plants", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Turning off leaks contributes to:",
+        "options": ["Sustainability", "Pollution", "Deforestation", "Energy waste"],
+        "answer": "Sustainability"
+      }
+    ],
+  
+    "course7": [
+      {
+        "question": "Using bicycles instead of cars helps:",
+        "options": ["Reduce traffic", "Reduce carbon emissions", "Improve health", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Carpooling is an example of:",
+        "options": ["Sustainable transportation", "Energy waste", "Single-use travel", "Pollution"],
+        "answer": "Sustainable transportation"
+      },
+      {
+        "question": "Electric vehicles reduce:",
+        "options": ["Carbon emissions", "Water usage", "Plastic waste", "Noise levels"],
+        "answer": "Carbon emissions"
+      },
+      {
+        "question": "Public transport reduces:",
+        "options": ["Pollution", "Traffic congestion", "Energy use", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Walking short distances instead of driving helps:",
+        "options": ["Save money", "Reduce emissions", "Improve health", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Which fuel type is eco-friendly?",
+        "options": ["Diesel", "Electric", "Coal", "Gasoline"],
+        "answer": "Electric"
+      },
+      {
+        "question": "Bike-sharing programs reduce:",
+        "options": ["Pollution", "Traffic", "Energy use", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Which contributes to sustainable transport?",
+        "options": ["Carpooling", "Flying frequently", "Single driver cars", "Excess shipping"],
+        "answer": "Carpooling"
+      },
+      {
+        "question": "Public buses are better than cars because:",
+        "options": ["Less energy per passenger", "More pollution", "Slower", "Expensive"],
+        "answer": "Less energy per passenger"
+      },
+      {
+        "question": "Electric scooters help reduce:",
+        "options": ["Carbon footprint", "Plastic waste", "Water usage", "Air pollution"],
+        "answer": "Carbon footprint"
+      }
+    ],
+  
+    "course8": [
+      {
+        "question": "What is a major source of air pollution?",
+        "options": ["Tree planting", "Factory emissions", "Cycling", "Solar energy"],
+        "answer": "Factory emissions"
+      },
+      {
+        "question": "Reducing plastic usage helps prevent:",
+        "options": ["Water pollution", "Air pollution", "Soil pollution", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Proper disposal of batteries prevents:",
+        "options": ["Energy waste", "Soil and water contamination", "Air pollution", "Noise pollution"],
+        "answer": "Soil and water contamination"
+      },
+      {
+        "question": "Which is a major greenhouse gas?",
+        "options": ["Oxygen", "CO₂", "Nitrogen", "Hydrogen"],
+        "answer": "CO₂"
+      },
+      {
+        "question": "Which practice reduces indoor pollution?",
+        "options": ["Ventilation", "Leaving appliances on", "Burning plastics", "Overwatering plants"],
+        "answer": "Ventilation"
+      },
+      {
+        "question": "Which is a renewable energy source?",
+        "options": ["Coal", "Oil", "Solar", "Natural gas"],
+        "answer": "Solar"
+      },
+      {
+        "question": "Planting trees reduces:",
+        "options": ["CO₂ levels", "Energy use", "Water waste", "Noise"],
+        "answer": "CO₂ levels"
+      },
+      {
+        "question": "Using clean fuels reduces:",
+        "options": ["Air pollution", "Plastic waste", "Water usage", "Noise"],
+        "answer": "Air pollution"
+      },
+      {
+        "question": "Smokestack emissions contribute to:",
+        "options": ["Climate change", "Noise pollution", "Plastic waste", "Energy savings"],
+        "answer": "Climate change"
+      },
+      {
+        "question": "Which reduces vehicle pollution?",
+        "options": ["Carpooling", "Driving alone", "Flying frequently", "Burning coal"],
+        "answer": "Carpooling"
+      }
+    ],
+  
+    "course9": [
+      {
+        "question": "Which animal is endangered due to habitat loss?",
+        "options": ["Tiger", "Cow", "Dog", "Cat"],
+        "answer": "Tiger"
+      },
+      {
+        "question": "Protecting forests helps:",
+        "options": ["Wildlife preservation", "Plastic production", "Energy waste", "Traffic reduction"],
+        "answer": "Wildlife preservation"
+      },
+      {
+        "question": "Creating wildlife corridors allows:",
+        "options": ["Animals to migrate safely", "Cars to move faster", "Pollution to reduce", "Factories to expand"],
+        "answer": "Animals to migrate safely"
+      },
+      {
+        "question": "Which marine animal is endangered?",
+        "options": ["Sharks", "Dolphins", "Turtles", "Clownfish"],
+        "answer": "Turtles"
+      },
+      {
+        "question": "Illegal hunting threatens:",
+        "options": ["Elephants", "Bamboo", "Rocks", "Water bottles"],
+        "answer": "Elephants"
+      },
+      {
+        "question": "Which is a habitat for amphibians?",
+        "options": ["Wetlands", "Deserts", "Urban areas", "Mountains"],
+        "answer": "Wetlands"
+      },
+      {
+        "question": "Biodiversity ensures:",
+        "options": ["Ecosystem stability", "More CO₂", "Pollution", "Noise"],
+        "answer": "Ecosystem stability"
+      },
+      {
+        "question": "Coral reefs are important because:",
+        "options": ["Marine life habitat", "Plastic storage", "Energy saving", "Air cleaning"],
+        "answer": "Marine life habitat"
+      },
+      {
+        "question": "Which human activity destroys habitats?",
+        "options": ["Deforestation", "Tree planting", "Cleaning rivers", "Recycling"],
+        "answer": "Deforestation"
+      },
+      {
+        "question": "Reforestation helps:",
+        "options": ["Biodiversity", "Increase CO₂", "Energy waste", "Plastic pollution"],
+        "answer": "Biodiversity"
+      }
+    ],
+  
+    "course10": [
+      {
+        "question": "Solar panels are an example of:",
+        "options": ["Green technology", "Fossil fuels", "Chemical waste", "Plastic"],
+        "answer": "Green technology"
+      },
+      {
+        "question": "Wind turbines help produce:",
+        "options": ["Clean energy", "Carbon dioxide", "Oil", "Water pollution"],
+        "answer": "Clean energy"
+      },
+      {
+        "question": "Which technology reduces carbon emissions?",
+        "options": ["Coal power", "Electric cars", "Diesel engines", "Incinerators"],
+        "answer": "Electric cars"
+      },
+      {
+        "question": "Hydroelectric dams produce:",
+        "options": ["Renewable energy", "CO₂", "Plastic", "Garbage"],
+        "answer": "Renewable energy"
+      },
+      {
+        "question": "Which energy source is non-renewable?",
+        "options": ["Coal", "Solar", "Wind", "Hydropower"],
+        "answer": "Coal"
+      },
+      {
+        "question": "LED lights save energy by:",
+        "options": [
+          "Using less electricity",
+          "Using more electricity",
+          "Producing CO₂",
+          "Wasting energy"
+        ],
+        "answer": "Using less electricity"
+      },
+      {
+        "question": "Using electric cars reduces:",
+        "options": ["Carbon emissions", "Water usage", "Noise only", "Plastic waste"],
+        "answer": "Carbon emissions"
+      },
+      {
+        "question": "Which is a clean energy source?",
+        "options": ["Oil", "Wind", "Coal", "Gasoline"],
+        "answer": "Wind"
+      },
+      {
+        "question": "Energy-efficient buildings reduce:",
+        "options": ["CO₂ emissions", "Water pollution", "Plastic waste", "Noise"],
+        "answer": "CO₂ emissions"
+      },
+      {
+        "question": "Smart grids help:",
+        "options": [
+          "Distribute energy efficiently",
+          "Pollute more",
+          "Increase waste",
+          "Use more coal"
+        ],
+        "answer": "Distribute energy efficiently"
+      }
+    ]
+  }
+  
